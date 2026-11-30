@@ -57,7 +57,7 @@ export const SHIRT_SIZE_SUGGESTIONS = ["14.5", "15", "15.5", "15.75", "16", "16.
 // --- Form options ------------------------------------------------------
 export const SALESPEOPLE = [
   "Bodhi", "Chase", "Chris", "Christian", "Colin", "Edris",
-  "Frank", "Jake", "Jeff", "Jonas", "Mattia", "Nor", "Ryder",
+  "Frank", "Jake", "Jeff", "Jonas", "Mattia", "Nor", "Ryder","Samuel",
 ];
 
 // OAuth scopes: Drive (create/read files this app makes) + read-only
